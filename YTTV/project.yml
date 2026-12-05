@@ -1,0 +1,23 @@
+name: YTTV
+options:
+  bundleIdPrefix: com.ryan
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  YTTV:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: YT TV
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UIStatusBarHidden: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight, UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryan.yttv
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
