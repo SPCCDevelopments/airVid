@@ -1,0 +1,25 @@
+name: AirVid
+options:
+  bundleIdPrefix: com.ryan
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  AirVid:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: AirVid
+        UILaunchScreen: {}
+        NSLocalNetworkUsageDescription: AirVid needs the local network to receive AirPlay from other devices.
+        NSBonjourServices: [_airplay._tcp]
+        UIBackgroundModes: [audio]
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryan.airvid
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
